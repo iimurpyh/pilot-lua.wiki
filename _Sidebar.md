@@ -84,9 +84,9 @@ Additional objects used in [[Microcontrollers|Microcontroller]]
   * [[Cursor.Y|Cursor#int-cursory]]
   * [[Cursor.Player|Cursor#string-cursorplayer]]
   * [[Cursor.Pressed|Cursor#boolean-cursorpressed]]
-* [[CoordinateInfo (TODO)|TODO]]
-* [[Body]]
-* [[System (TODO)|TODO]]
+* [[CoordinateInfo]]
+* [[Body (DEPRECATED)]]
+* [[System (DEPRECATED)|TODO]]
 
 ## Public Resources
 
