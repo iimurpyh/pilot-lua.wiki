@@ -5,7 +5,7 @@ A part which can display GUI content on its surface
 ### Methods
 * [`Vector2 Screen:GetDimensions()`](#vector2-screengetdimensions)
 * [`void Screen:ClearElements(string className, dictionary properties)`](#void-screenclearelementsstring-classnamenil-dictionary-properties)
-* [`ScreenObject Screen:CreateElement(string elementClass, dictionary properties)`](#screenobject-screencreateelementstring-classname-dictionary-properties)
+* [`ScreenObject Screen:CreateElement(string className, dictionary properties)`](#screenobject-screencreateelementstring-classname-dictionary-properties)
 
 ___
 
@@ -15,7 +15,7 @@ ___
 
 ___
 
-## `void Screen:ClearElements(string className=nil, dictionary properties)`
+## `void Screen:ClearElements(string className, dictionary properties)`
 
 > Clears the elements on the screen. Optionally a `className` can be passed to select only a specific type of object. (The effect of `properties` is currently unknown)
 
