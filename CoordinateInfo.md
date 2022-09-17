@@ -2,6 +2,17 @@ Returns information about a celestial object.
 
 ## Table of contents
 
+### Properties
+* [`string Name`](#string-name)
+* [`string Type`](#string-type)
+* [`string SubType`](#string-subtype)
+* [`Color3 Color`](#color3-color)
+* [`boolean TidallyLocked`](#boolean-tidallylocked)
+* [`table Resources`](#table-resources)
+* [`number Gravity`](#number-gravity)
+* [`number BeaconCount`](#number-beaconcount)
+* [`boolean HasRings`](#boolean-hasrings)
+
 ## `string Name`
 > Name of the celestial object.
 
@@ -9,22 +20,22 @@ Returns information about a celestial object.
 > Either "Planet" or "Star".
 
 ## `string SubType`
-> FThe planet type or star type.
+> The planet type or star type.
 
 ## `Color3 Color`
 > Color of the celestial object.
 
 ## `boolean TidallyLocked`
-> Is tidallylocked?
+> Whether or not the planet has a day-night cycle.
 
 ## `table Resources`
-> Resources of the planet.
+> The names of the resources the planet has as strings.
 
 ## `number Gravity`
 > Gravity of the planet.
 
 ## `number BeaconCount`
-> Active beacons in the region.
+> Number of active beacons in the region.
 
 ## `boolean HasRings`
-> Planet has rings?
+> Whether or not the planet has rings.
