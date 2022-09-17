@@ -6,8 +6,8 @@ The base type for all objects.
 * [`string Part.ClassName`](#string-partclassname)
 
 ### Methods
-* [`Color3 Part:GetColor()`](#color3-partgetcolor-inunstable)
-* [`Vector3 Part:GetSize()`](#vector3-partgetsize-inunstable)
+* [`Color3 Part:GetColor()`](#color3-partgetcolor-in-unstable))
+* [`Vector3 Part:GetSize()`](#vector3-partgetsize-in-unstable)
 * [`void Part:Trigger()`](#void-parttrigger)
 * [`void Part:Configure(dictionary properties)`](#void-partconfiguredictionary-properties)
 * [`void Part:Connect(string eventName, function callback)`](#void-partconnectstring-eventname-function-callback)
@@ -24,13 +24,13 @@ ___
 
 ___
 
-## `Color3 Part:GetColor()`<sup>[IN UNSTABLE]</sup>
+## `Color3 Part:GetColor()` <sup>[IN UNSTABLE]</sup>
 
 > Gets the color of the part as a Color3.
 
 ___
 
-## `Vector3 Part:GetSize()`<sup>[IN UNSTABLE]</sup>
+## `Vector3 Part:GetSize()` <sup>[IN UNSTABLE]</sup>
 
 > Gets the size of the part as a Vector3.
 
