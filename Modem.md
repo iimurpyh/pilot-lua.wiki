@@ -21,7 +21,7 @@ ___
 
 ## `string Modem:GetRequest(string domain)`
 
-> Gets the data listed on the `domain` in the WOS internet.
+> Gets the data listed on the `domain`.
 
 ___
 
