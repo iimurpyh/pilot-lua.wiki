@@ -7,10 +7,10 @@ Stuff still left to do on the Wiki.
 * [ ] Document additional globals
 * [ ] Document all Parts' microcontroller functions (In detail)
 * [ ] Document all Parts' microcontroller events (In detail)
-* [ ] Add code examples for most of the common microcontroller entries
+* [X] Add code examples for most of the common microcontroller entries
 * [ ] Document all Parts' configurables (In detail)
 * [ ] Document certain game mechanics related to microcontrollers such as Ethernet Cable and Ports
-* [ ] Further documentation
+* [X] Further documentation
 * [x] Organize documentation pages & clean up
 
 ## Documentation to be done
