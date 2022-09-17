@@ -23,4 +23,4 @@ ___
 
 ## `ScreenObject Screen:CreateElement(string className, dictionary properties)`
 
-> Creates a [[ScreenObject]] with the given `className` and returns it after setting the given `properties` for the object.
+> Creates a `className` element and returns it wrapped as a [[ScreenObject]].
