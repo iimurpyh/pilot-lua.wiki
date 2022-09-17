@@ -3,11 +3,11 @@ A device which can measure various things in the environment such as Temperature
 ## Table of Contents
 
 ### Methods
-* [`number Instrument:GetReading(int typeId=nil)`](#number-instrumentgetreadingint-typeidnil)
+* [`any Instrument:GetReading(int typeId=nil)`](#any-instrumentgetreadingint-typeidnil)
 
 ___
 
-## `number Instrument:GetReading(int typeId=nil)`
+## `any Instrument:GetReading(int typeId=nil)`
 
 > Gets the reading from the sensor. You can also pass an integer value type and the Instrument will return that reading type.
 
