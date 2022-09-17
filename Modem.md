@@ -9,7 +9,7 @@ A part which is used to communicate data between other modems.
 * [`void Modem:SendMessage(string data, int id)`](#void-modemsendmessagestring-data-int-id)
 
 ### Events
-* [`Event Modem.MessageSent(string data)`](#event-modemmessagesentstring-data)
+* [`Event "MessageSent" (string data)`](#event-messagesentstring-data)
 
 ___
 
