@@ -66,16 +66,16 @@ ___
 - Sets a switch's SwitchValue to be on.
 ```lua
 local switch = GetPartFromPort(1, "Switch") -- Get the switch that is connected to the port with ID 1.
-switch:Configure( { SwitchValue = true } ) -- Enable the switch.
+switch:Configure({ SwitchValue = true }) -- Enable the switch.
 ```
 
-- Change the telescope coords with a keyboard. Doesn't require formatting.
+- Change the telescope coords with a keyboard and print out the data. Doesn't require formatting. Can be upgraded to use a screen instead of printing to the console.
 ```lua
 local keyboard = GetPartFromPort(1, "Keyboard") -- Same deal here, but with a keyboard.
 local telescope = GetPartFromPort(1, "Telescope")
 
-keyboard:Connect("TextInputted", function(text)
-  telescope:Configure:({ViewCoordinates = text .. ", false"})
+keyboard:Connect("TextInputted", function(text) -- Attach the function to the event "TextInputted".
+  telescope:Configure:({ ViewCoordinates = text .. ", false" })
   print(telescope:GetCoordinate())
 end)
 ```
