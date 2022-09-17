@@ -1,4 +1,4 @@
-A part that dispenses items when triggered, or when `:Dispense()` is called on it.
+A part that dispenses items when triggered, or when `:Dispense()` is called.
 
 ## Table of contents
 
