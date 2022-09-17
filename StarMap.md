@@ -8,10 +8,20 @@ ___
 
 ## `[Body] StarMap:GetBodies()`
 
-> Returns an array of [[Body]] entries.
+> Returns an iterator.
+```lua
+for k, v in pairs(StarMap:GetBodies())do
+  print(k, v)
+end
+```
 
 ___
 
 ## `[System] StarMap:GetSystems()`
 
-> Returns an array of [[System]]s.
+> Returns an iterator.
+```lua
+for k, v in pairs(StarMap:GetSystems())do
+  print(k, v)
+end
+```
