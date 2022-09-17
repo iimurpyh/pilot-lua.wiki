@@ -1,4 +1,4 @@
-A storage container which allows you to store all materials excluding liquids. Can only store one resource type at a time. 
+A container used to store solid materials and other parts alike. Can only hold one resource type at a time.
 
 ## Table of contents
 
