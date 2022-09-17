@@ -10,7 +10,7 @@ ___
 
 > An event which fires when a Player sends a chat message.
 
-# Code example
+### Code example
 
 Runs a command only if the whitelisted player wrote it.
 ```lua
