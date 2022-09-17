@@ -1,4 +1,5 @@
-A part which can be used to universally and publicly store data on a "domain" and communicate between regions.
+A part which is used to communicate data between other modems.
+!! This can't be used to access the web. !!
 
 ## Table of contents
 
@@ -14,15 +15,13 @@ ___
 
 ## `void Modem:PostRequest(string domain, string data)`
 
-> Posts the `data` onto the `domain` in the WOS internet. Lock your microcontroller to protect the data from being edited by other players.
-> This can't be used to access the web.
+> Posts `data` on domain `domain`. Lock your microcontroller to prevent the data from being stolen.
 
 ___
 
 ## `string Modem:GetRequest(string domain)`
 
-> Gets the data listed on the given `domain` in the WOS internet.
-> This can't be used to access the web.
+> Gets the data listed on the `domain` in the WOS internet.
 
 ___
 
@@ -32,6 +31,6 @@ ___
 
 ___
 
-## `Event Modem.MessageSent(string data)`
+## `Event "MessageSent" (string data)`
 
 > Fired when the Modem receives a message from another modem.
