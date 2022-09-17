@@ -1,4 +1,4 @@
-A part used to store data from microcontrollers.
+A part used to store information for microcontrollers.
 
 ## Table of contents
 
@@ -11,22 +11,22 @@ ___
 
 ## `void Disk:ClearDisk()`
 
-> Clears ALL information on the disk.
+> Wipes the disk clean.
 
 ___
 
 ## `void Disk:Write(string key, string data)`
 
-> Writes the `data` to the given `key` on the disk.
+> Writes `data` to the field `key` inside a disk.
 
 ___
 
 ## `string Disk:Read(string key)`
 
-> Reads the data from the given `key` on the disk and returns it.
+> Returns any data in the `key` field.
 
 ___
 
 ## `dictionary Disk:ReadEntireDisk()`
 
-> Reads all data from the Disk and returns it as a dictionary.
+> Returns all data as a dictionary.
