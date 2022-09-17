@@ -14,9 +14,19 @@ ___
 > An example of the format can be seen below: 
 > ```lua
 > {
->  ["PLAYER_NAME"] = VECTOR3_POSITION;
->  ["PLAYER_NAME2"] = VECTOR3_POSITION;
->  ["PLAYER_NAME3"] = VECTOR3_POSITION;
+>  [string PLAYER_NAME] = Vector3 VECTOR3_POSITION;
+>  ...
 > }
 > ```
 > where `PLAYER_NAME` is the player's name, and `VECTOR3_POSITION` is the position of the player
+
+## Code examples
+- We print out the dictionary every 30 seconds. Lifesensors are mostly useful in turrets and player-seeking missiles.
+```lua
+local lifesensor = GetPartFromPort(1, "LifeSensor")
+
+while true do
+  print(JSONEncode(lifesensor:GetReading()))
+  task.wait(30)
+end
+```
