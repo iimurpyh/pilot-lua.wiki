@@ -10,17 +10,18 @@ The base type for all objects.
 * [`Vector3 Part:GetSize()`](#vector3-partgetsize-in-unstable)
 * [`void Part:Trigger()`](#void-parttrigger)
 * [`void Part:Configure(dictionary properties)`](#void-partconfiguredictionary-properties)
-* [`void Part:Connect(string eventName, function callback)`](#void-partconnectstring-eventname-function-callback)
+* [`void Part:Connect(string Event, function callback)`](#void-partconnectstring-eventname-function-callback)
 
 ### Events
-* [`Event Part.Triggered()`](#events-part-triggered)
-* [`Event Part.Configured()`](#events-part-configured)
+* [`Event "Triggered"`](#event-triggered)
+* [`Event "Configured"`](#event-configured)
 
 ___
 
 ## `string Part.ClassName`
 
-> A string representing the type of the object, for example, `Port` or `Screen`.
+> A string representing the type of the object.
+Ex: `Port`, `Screen`.
 
 ___
 
@@ -38,33 +39,43 @@ ___
 
 ## `void Part:Trigger()`
 
-> Triggers the part
-
+> Triggers functionality of the part.
+Ex: Hyperdrive => Warp, Switch => Toggle on/off.
 ___
 
 ## `void Part:Configure(Dictionary properties)`
 
 > Updates the part's configuration options.
 
-### Code example
-
-The following code example sets a switch's SwitchValue to be on.
-
-```lua
-local switch = GetPartFromPort(1, "Switch") -- A Switch part
-switch:Configure( { SwitchValue = true } ) -- Set it to be on
-```
-
-___
-
-## `void? Part:Connect(string eventName, function callback)`
+## `void? Part:Connect(string Event, function callback)`
 
 > Connects to an event on a part. Some parts have special events.
 
-## `Event Part.Triggered()`
+## `Event "Triggered"`
 
 > An event which fires when the part is triggered.
 
-## `Event Part.Configured()`
+## `Event "Configured"`
 
 > An event which fires when the part is configured.
+
+___
+
+### Code examples
+
+- Sets a switch's SwitchValue to be on.
+```lua
+local switch = GetPartFromPort(1, "Switch") -- Get the switch that is connected to the port with ID 1.
+switch:Configure( { SwitchValue = true } ) -- Enable the switch.
+```
+
+- Change the telescope coords with a keyboard. Doesn't require formatting.
+```lua
+local keyboard = GetPartFromPort(1, "Keyboard") -- Same deal here, but with a keyboard.
+local telescope = GetPartFromPort(1, "Telescope")
+
+keyboard:Connect("TextInputted", function(text)
+  telescope:Configure:({ViewCoordinates = text .. ", false"})
+  print(telescope:GetCoordinate())
+end)
+```
