@@ -46,6 +46,7 @@
     * [[Modem:PostRequest()|Modem#void-modempostrequeststring-domain-string-data]]
     * [[Modem:GetRequest()|Modem#string-modemgetrequeststring-domain]]
     * [[Modem:SendMessage()|Modem#void-modemsendmessagestring-data-int-id]]
+    * [[Event "MessageSent"|Modem#event-messagesentstring-data]]
   * [[Screen]]
     * [[TouchScreen]]
       * [[TouchScreen:GetCursor()|TouchScreen#cursor-touchscreengetcursor]]
