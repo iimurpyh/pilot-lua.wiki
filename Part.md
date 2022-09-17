@@ -6,8 +6,8 @@ The base type for all objects.
 * [`string Part.ClassName`](#string-partclassname)
 
 ### Methods
-* [`Color3 Part:GetColor()`](#color3-partgetcolor)
-* [`Vector3 Part:GetSize()`](#vector3-partgetsize)
+* [`Color3 Part:GetColor()`](#color3-partgetcolor-inunstable)
+* [`Vector3 Part:GetSize()`](#vector3-partgetsize-inunstable)
 * [`void Part:Trigger()`](#void-parttrigger)
 * [`void Part:Configure(dictionary properties)`](#void-partconfiguredictionary-properties)
 * [`void Part:Connect(string eventName, function callback)`](#void-partconnectstring-eventname-function-callback)
