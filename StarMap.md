@@ -11,7 +11,7 @@ ___
 > Returns an iterator.
 ```lua
 for k, v in StarMap:GetBodies() do
-  print(k, v)
+  print(k, v) -- v is coordinates, k is null.
 end
 ```
 
