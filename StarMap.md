@@ -10,7 +10,7 @@ ___
 
 > Returns an iterator.
 ```lua
-for k, v in pairs(StarMap:GetBodies())do
+for k, v in StarMap:GetBodies() do
   print(k, v)
 end
 ```
@@ -21,7 +21,7 @@ ___
 
 > Returns an iterator.
 ```lua
-for k, v in pairs(StarMap:GetSystems())do
+for k, v in StarMap:GetSystems() do
   print(k, v)
 end
 ```
