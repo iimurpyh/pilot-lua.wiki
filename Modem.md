@@ -33,4 +33,4 @@ ___
 
 ## `Event "MessageSent" (string data)`
 
-> Fired when the Modem receives a message from another modem with the same [NetworkId].
+> Fired when the Modem receives a message from another modem with the same [NetworkId](#).
