@@ -25,7 +25,7 @@ ___
 
 ## `Event Keyboard.KeyPressed(KeyCode key, string keyString, UserInputState state, string Player)`
 
-> An event which fires when a Player presses a key on the Keyboard.
+> An event which fires when a player sitting on a Seat connected to the Keyboard presses a key.
 `keyString` is the key pressed as a string (for example, `a` if the player pressed A.) If shift is held, the keyString will be capitalized. If the key is non-printable (i.e. shift or return) `keyString` will be nil.
 `state` is always Enum.UserInputType.End.
 
@@ -33,4 +33,4 @@ ___
 
 ## `Event Keyboard.TextInputted(string text, string Player)`
 
-> An event which fires when a Player presses "Enter" on the keyboard.
+> An event which fires when a Player presses "Enter" on the keyboard UI.
