@@ -63,7 +63,7 @@ ___
 
 ### Code examples
 
-- Sets a switch's SwitchValue to be on.
+- Toggles the switch on/off.
 ```lua
 local switch = GetPartFromPort(1, "Switch") -- Get the switch that is connected to the port with ID 1.
 switch:Configure({ SwitchValue = true }) -- Enable the switch.
