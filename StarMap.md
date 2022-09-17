@@ -1,12 +1,12 @@
 A part which displays information about solar systems and planet bodies within those systems.
 
 ## Table of contents
-* [`[Body] StarMap:GetBodies()`](#body-starmapgetbodies)
-* [`[System] StarMap:GetSystems()`](#system-starmapgetsystems)
+* [`iterator StarMap:GetBodies()`](#iterator-starmapgetbodies)
+* [`iterator StarMap:GetSystems()`](#iterator-starmapgetsystems)
 
 ___
 
-## `[Body] StarMap:GetBodies()`
+## `iterator StarMap:GetBodies()`
 
 > Returns an iterator.
 ```lua
@@ -17,11 +17,11 @@ end
 
 ___
 
-## `[System] StarMap:GetSystems()`
+## `iterator StarMap:GetSystems()`
 
 > Returns an iterator.
 ```lua
 for k, v in StarMap:GetSystems() do
-  print(k, v)
+  print(k, v) -- v is coordinates, k is null.
 end
 ```
