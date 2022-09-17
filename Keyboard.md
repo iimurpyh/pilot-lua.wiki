@@ -13,24 +13,24 @@ ___
 
 ## `void Keyboard:SimulateKeyPress(string? key, string Player)`
 
-> Takes a string as a key to press and simulates pressing that key for the Keyboard.
+> Simulates a key press just like you would press a key on the keyboard.
 
 ___
 
 ## `void Keyboard:SimulateTextInput(string? input, string Player)`
 
-> Takes a string as input and simulates typing that string for the Keyboard.
+> Simulates textinput just like you would type in the keyboard and enter.
 
 ___
 
 ## `Event Keyboard.KeyPressed(KeyCode key, string keyString, UserInputState state, string Player)`
 
 > An event which fires when a player sitting on a Seat connected to the Keyboard presses a key.
-`keyString` is the key pressed as a string (for example, `a` if the player pressed A.) If shift is held, the keyString will be capitalized. If the key is non-printable (i.e. shift or return) `keyString` will be nil.
+`keyString` is the key pressed as a string (for example, `a` if the player pressed A.) If shift is held, the keyString will be capitalized. If the key is non-printable (i.e. shift or backspace) `keyString` will be nil.
 `state` is always Enum.UserInputType.End.
 
 ___
 
 ## `Event Keyboard.TextInputted(string text, string Player)`
 
-> An event which fires when a Player presses "Enter" on the keyboard UI.
+> An event that fires when a player inputs text and presses "Enter" (or "Return") on the keyboard.
