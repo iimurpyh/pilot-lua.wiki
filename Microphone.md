@@ -3,7 +3,7 @@ A device which allows you to recieve player chat messages.
 ## Table of contents
 
 ### Events
-* [`Event Microphone.Chatted(string Player, string message)`](#events-microphonechattedstring-player-string-message)
+* [`Event Microphone.Chatted(string Player, string message)`](#event-microphonechattedstring-player-string-message)
 
 ___
 
