@@ -9,4 +9,4 @@ ___
 
 ## `Event TouchSensor.Touched()`
 
-> Fires when the touch sensor is touched by something. The object or the touch sensor itself must be loose objects (e.g. a player).
+> Fires when the touch sensor is touched by something. The object or the touch sensor itself must be unanchored.
