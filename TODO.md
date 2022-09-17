@@ -14,20 +14,20 @@ Stuff still left to do on the Wiki.
 * [x] Organize documentation pages & clean up
 
 ## Documentation to be done
-* **DOCUMENT ME** [[CoordinateInfo TODO]]
-* **DOCUMENT ME** [[Body TODO]]
-* **DOCUMENT ME** [[System TODO]]
+* ~~**DOCUMENT ME** [[CoordinateInfo TODO]]~~
+* ~~**DOCUMENT ME** [[Body TODO]]~~
+* ~~**DOCUMENT ME** [[System TODO]]~~
 * **DOCUMENT ME** [[Event TODO]]
 * [[Part]]
-  * **DOCUMENT ME** Event Part.Triggered
-  * **DOCUMENT ME** Event Part.Configured
-  * [[Microphone]]
-    * **DOCUMENT ME** Event Microphone.Chatted
-  * [[Modem]]
-    * **DOCUMENT ME** Event Modem.MessageSent
+  * ~~**DOCUMENT ME** Event Part.Triggered~~
+  * ~~**DOCUMENT ME** Event Part.Configured~~
+  * ~~[[Microphone]]~~
+    * ~~**DOCUMENT ME** Event Microphone.Chatted~~
+  * ~~[[Modem]]~~
+    * ~~**DOCUMENT ME** Event Modem.MessageSent~~
   * [[TouchScreen]]
     * **DOCUMENT ME** Event TouchScreen.CursorMoved
     * **DOCUMENT ME** Event TouchScreen.CursorPressed
     * **DOCUMENT ME** Event TouchScreen.CursorReleased
-  * [[TouchSensor]]
-    * **DOCUMENT ME** Event TouchSensor.Touched
+  * ~~[[TouchSensor]]~~
+    * ~~**DOCUMENT ME** Event TouchSensor.Touched~~
