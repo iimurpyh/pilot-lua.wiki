@@ -2,29 +2,29 @@ Returns information about a celestial object.
 
 ## Table of contents
 
-## Name
+## `string Name`
 > Name of the celestial object.
 
-## Type
+## `string Type`
 > Either "Planet" or "Star".
 
-## SubType
+## `string SubType`
 > FThe planet type or star type.
 
-## Color
+## `Color3 Color`
 > Color of the celestial object.
 
-## TidallyLocked
+## `boolean TidallyLocked`
 > Is tidallylocked?
 
-## Resources
+## `table Resources`
 > Resources of the planet.
 
-## Gravity
+## `number Gravity`
 > Gravity of the planet.
 
-## BeaconCount
+## `number BeaconCount`
 > Active beacons in the region.
 
-## HasRings
+## `boolean HasRings`
 > Planet has rings?
