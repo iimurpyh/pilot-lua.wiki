@@ -3,9 +3,13 @@ Roblox globals and libraries accessible to microcontrollers.
 ## Table of contents
 
 * [Basics](#basics)
-  * [`number, number wait(float time=1/30)`](#number,number-waitfloat-time130)
-  * [`tick`](#number-tick)
+  * [`number tick()`](#number-tick)
   * [`void print(any...)`](#void-printany-todo)
+* [task](#task)
+  * [`string task.wait(number duration=0)`](#string-taskwaitnumber-duration0)
+  * [`string task.delay(number duration, function functionOrThread, Variant ...)`](#string-taskdelaynumber-duration-function-functionorthread-variant-)
+  * [`string task.defer(function functionOrThread, Variant ...)`](#string-taskdeferfunction-functionorthread-variant-)
+  * [`string task.spawn(function functionOrThread, Variant ...)`](#string-taskspawnfunction-functionorthread-variant-)
 * [coroutine](#coroutine)
   * [`thread coroutine.create(function body)`](#thread-coroutinecreatefunction-body)
   * [`any... coroutine.resume(thread target, any...)`](#any-coroutineresumethread-target-any)
@@ -14,16 +18,13 @@ Roblox globals and libraries accessible to microcontrollers.
   * [`string coroutine.status(thread target)`](#string-coroutinestatusthread-target)
 * [debug](#debug)
   * [`string debug.traceback(string prefix=nil, int level=1)`](#string-debugtracebackstring-prefixnil-int-level1)
-* [Functions to avoid](#functions-to-avoid)
+* [Deprecated](#deprecated)
+  * [`number, number wait(float time=1/30)`](#deprecated-number-number-waitfloat-time130)
+  * [`void delay(optional float time, function callback)`](#deprecated-void-delayoptional-float-time-function-callback)
+  * [`void spawn(function callback)`](#deprecated-void-spawnfunction-callback)
 
 
 ## Basics
-
-### [`number, number wait(float time=1/30)`](https://developer.roblox.com/en-us/api-reference/lua-docs/Roblox-Globals)
-
-> Waits for a given time (in seconds). You can't wait any shorter than two Roblox ticks which is about `1/30`th of a second (Usually called "Heartbeat" which is very similar to FPS, but its not frames being rendered, its physics and other stuff like sending data. A better way to write it would be TPS).
-> It returns the time that `wait` waited for which isn't perfect (Measuring the time yourself is more accurate), and it returns the same value that `elapsedTime()` would return. `elapsedTime` is removed from microcontrollers so this is one way to access this however better time measurements exist.
-> You can estimate the TPS of the server like so: `2/wait()`. This basically says "how many times wait would get called to take two seconds?" The time wait takes is roughly `2 * 1/TPS` because the time a tick takes is roughly `1/TPS`, so times two ticks for the wait time. You can simplify this to "wait takes roughly `2/TPS`" so to estimate `TPS` you can just do `2/wait()`.
 
 ___
 
@@ -36,6 +37,38 @@ ___
 ### `void print(any...)`
 
 > Prints the arguments given to it to the developer console of the player who locked the Microcontroller.
+
+___
+
+## [`task`](https://developer.roblox.com/en-us/api-reference/lua-docs/task)
+
+A library for various event scheduling methods, most of which are improved versions of previous globals (i.e. `wait()`.)
+
+### [`string task.wait(number duration=0)`](https://developer.roblox.com/en-us/api-reference/lua-docs/task)
+
+> Yields the current thread until the given duration (in seconds) has elapsed, then resumes the thread on the next [Heartbeat](https://developer.roblox.com/en-us/api-reference/event/RunService/Heartbeat) step. The actual amount of time elapsed is returned.
+>
+>If no duration is given, it will default to zero (0). This means the thread resumes on the very next step, which is equivalent in behavior to `RunService.Heartbeat:Wait()`
+>
+>Unlike the global wait, this function does not throttle and guarantees the resumption of the thread on the first Heartbeat that occurs when it is due. This function also only returns the elapsed time and nothing else.
+
+### [`string task.delay(number duration, function functionOrThread, Variant ...)`](https://developer.roblox.com/en-us/api-reference/lua-docs/task)
+
+>Accepts a function or a thread (as returned by `coroutine.create`) and schedules it to be called/resumed on the next [Heartbeat](https://developer.roblox.com/en-us/api-reference/event/RunService/Heartbeat) after the given amount of time in seconds has elapsed. Arguments after the second are sent to the function/thread.
+>
+>This function differs from the global delay function in that no throttling occurs: on the very same Heartbeat step in which enough time has passed, the function is guaranteed to be called/resumed. Providing a duration of zero (0) will guarantee that the function is called on the very next Heartbeat.
+>
+>You can calculate the actual time passed by calling `os.clock` upon scheduling and in the scheduled function.
+
+### [`string task.defer(function functionOrThread, Variant ...)`](https://developer.roblox.com/en-us/api-reference/lua-docs/task)
+
+>Accepts a function or a thread (as returned by coroutine.create) and defers it until the next [resumption cycle](https://devforum.roblox.com/t/1240569), at which point it is resumed with the engine’s scheduler like with `task.spawn`. Arguments after the first are sent to the function/thread. This function does not return any value, even if the provided function returns one immediately.
+>
+>This function should be used when a similar behavior to `task.spawn` is desirable, but the thread does not need to run immediately.
+>
+### [`string task.spawn(function functionOrThread, Variant ...)`](https://developer.roblox.com/en-us/api-reference/lua-docs/task)
+
+>Accepts a function or a thread (as returned by `coroutine.create`) and calls/resumes it immediately through the engine’s scheduler. Arguments after the first are sent to the function/thread. This function does not return any value, even if the provided function returns one immediately.
 
 ___
 
@@ -97,7 +130,7 @@ ___
 
 This is a "fancy" way to pcall which puts the stack trace of the error after its message. It uses xpcall to set the error handler to `debug.traceback`.
 
-To give a brief explanation, xpcall is just like pcall but it allows you to pass in an error handler function. This function gets called *at* the location of the error, and, whatever it returns gets returned as xpcall's second option (if `success` is false).
+Xpcall works the same as pcall, but it allows you to pass a function to handle errors. This function gets called *at* the location of the error, and whatever it returns gets returned as xpcall's second option (if `success` is false).
 
 So, when an error message occurs, it returns `debug.traceback(errorMessage)` getting called where the error is, so, it gets the stack trace of the location of the error, and that means that what you will get is the error message but with a stack trace attached.
 
@@ -109,12 +142,16 @@ ___
 
 ## Deprecated
 
+These globals have been replaced with alternatives.
+
+### **[Deprecated]** [`number, number wait(float time=1/30)`](https://developer.roblox.com/en-us/api-reference/lua-docs/Roblox-Globals)
+
+> Waits for a given time (in seconds), or the next [Heartbeat](https://developer.roblox.com/en-us/api-reference/event/RunService/Heartbeat) if called without arguments. Succeeded by `task.wait`.
+
 ### **[Deprecated]** [`void delay(optional float time, function callback)`](https://developer.roblox.com/en-us/api-reference/lua-docs/Roblox-Globals#functions)
 
-> Waits the specified time, then spawns the passed function in a new thread. Succeeded by `task.delay`
-
-___
+> Waits the specified time, then spawns the passed function in a new thread. Succeeded by `task.delay`.
 
 ### **[Deprecated]** [`void spawn(function callback)`](https://developer.roblox.com/en-us/api-reference/lua-docs/Roblox-Globals#functions)
 
-> Spawns the passed function in a new thread. Succeeded by `task.spawn`
+> Spawns the passed function in a new thread. Succeeded by `task.spawn`.
