@@ -6,7 +6,7 @@ The base type for all objects.
 * [`string Part.ClassName`](#string-partclassname)
 
 ### Methods
-* [`Color3 Part:GetColor()`](#color3-partgetcolor-in-unstable))
+* [`Color3 Part:GetColor()`](#color3-partgetcolor-in-unstable)
 * [`Vector3 Part:GetSize()`](#vector3-partgetsize-in-unstable)
 * [`void Part:Trigger()`](#void-parttrigger)
 * [`void Part:Configure(dictionary properties)`](#void-partconfiguredictionary-properties)
