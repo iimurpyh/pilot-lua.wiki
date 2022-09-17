@@ -15,7 +15,7 @@ ___
 
 ## `void Modem:PostRequest(string domain, string data)`
 
-> Posts `data` on domain `domain`. Lock your microcontroller to prevent the data from being stolen.
+> Posts `data` on domain `domain`. ~~Locking microcontrollers prevents peeking.~~
 
 ___
 
