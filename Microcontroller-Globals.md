@@ -35,7 +35,7 @@ ___
 
 ### `array GetPartsFromPort(int port, string partType)`
 
-> Gets an array of parts from the given port number.
+> Gets an array of parts from the given port number in no particular order.
 
 #### Code example
 
