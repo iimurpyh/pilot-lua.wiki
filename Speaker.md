@@ -23,4 +23,4 @@ ___
 
 ## `void Speaker:Chat(string message)`
 
-> Displays the given `message` in a chat bubble above the Speaker part.
+> Displays the `message` in a chat bubble just like if a player said it.
