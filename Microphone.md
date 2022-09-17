@@ -10,9 +10,9 @@ ___
 
 > An event which fires when a Player sends a chat message.
 
-### Code examples
+## Code example
 
-- Runs a command only if the whitelisted player wrote it.
+Runs a command only if the whitelisted player wrote it.
 ```lua
 local mic = GetPartFromPort(1, "Microphone")
 
