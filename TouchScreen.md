@@ -21,3 +21,9 @@ ___
 ## `Event "CursorPressed" (boolean Pressed, number X, string Player, number Y)`
 
 > Fired when a player left clicks on the screen.
+> `Pressed` will always be true.
+
+## `Event "CursorReleased" (boolean Pressed, number X, string Player, number Y)`
+
+> Fired when a player releases the left click button on the screen.
+> `Pressed` will always be false.
