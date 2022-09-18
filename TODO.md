@@ -18,14 +18,14 @@ Stuff still left to do on the Wiki.
 * ~~**DOCUMENT ME** [[Body TODO]]~~
 * ~~**DOCUMENT ME** [[System TODO]]~~
 * **DOCUMENT ME** [[Event TODO]]
-* [[Part]]
+* ~~[[Part]]~~
   * ~~**DOCUMENT ME** Event Part.Triggered~~
   * ~~**DOCUMENT ME** Event Part.Configured~~
   * ~~[[Microphone]]~~
     * ~~**DOCUMENT ME** Event Microphone.Chatted~~
   * ~~[[Modem]]~~
     * ~~**DOCUMENT ME** Event Modem.MessageSent~~
-  * [[TouchScreen]]
+  * ~~[[TouchScreen]]~~
     * ~~**DOCUMENT ME** Event TouchScreen.CursorMoved~~
     * ~~**DOCUMENT ME** Event TouchScreen.CursorPressed~~
     * ~~**DOCUMENT ME** Event TouchScreen.CursorReleased~~
