@@ -2,7 +2,7 @@ A variant of [[Screen]] which can handle mouse input and track player cursors. I
 
 ## Table of contents
 * [`Cursor TouchScreen:GetCursor()`](#cursor-touchscreengetcursor)
-* [`[Cursor] TouchScreen:GetCursors()`](#cursor-touchscreengetcursors)
+* [`Cursor TouchScreen:GetCursors()`](#cursor-touchscreengetcursors)
 
 ___
 
@@ -10,7 +10,7 @@ ___
 
 > Returns the active [[Cursor]] on the TouchScreen.
 
-## `[Cursor] TouchScreen:GetCursors()`
+## `Cursor TouchScreen:GetCursors()`
 
 > Returns all [[Cursor]]s on the TouchScreen.
 
