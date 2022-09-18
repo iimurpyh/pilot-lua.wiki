@@ -11,7 +11,7 @@ ___
 
 > Gets the reading from the sensor. You can also pass an integer value type and the Instrument will return that reading type.
 
-### Valid types
+### Currently Known Types
 * `0` - Velocity
 * `1` - Rotational Velocity
 * `2` - Temperature (Fahrenheit)
