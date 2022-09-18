@@ -7,6 +7,8 @@ A part which is used to communicate data between other modems.
 * [`void Modem:PostRequest(string domain, string data)`](#void-modempostrequeststring-domain-string-data)
 * [`string Modem:GetRequest(string domain)`](#string-modemgetrequeststring-domain)
 * [`void Modem:SendMessage(string data, int id)`](#void-modemsendmessagestring-data-int-id)
+* [`void Modem:RealPostRequest(string domain, string data, boolean AsyncBool, function transformFunction, table optionalHeaders)`](#void-modemrealpostrequeststring-domain-string-data-boolean-asyncbool-function-transformfunction-table-optionalheaders)
+
 
 ### Events
 * [`Event "MessageSent" (string data)`](#event-messagesentstring-data)
