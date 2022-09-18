@@ -1,4 +1,4 @@
-A variant of [[Screen]] which can accept mouse input and track player cursors. All items from [[Screen]] also exist on TouchScreen.
+A variant of [[Screen]] which can handle mouse input and track player cursors. Inherits [[Screen]].
 
 ## Table of contents
 * [`Cursor TouchScreen:GetCursor()`](#cursor-touchscreengetcursor)
@@ -10,8 +10,10 @@ ___
 
 > Returns the active [[Cursor]] on the TouchScreen.
 
-___
-
 ## `[Cursor] TouchScreen:GetCursors()`
 
 > Returns all [[Cursor]]s on the TouchScreen.
+
+## `Event "CursorMoved" (boolean Pressed, number X, string Player, number Y)`
+
+> When a player moves their mouse over the screen, this event is fired.
