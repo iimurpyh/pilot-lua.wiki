@@ -14,10 +14,10 @@ ___
 ### Valid types
 * `0` - Velocity
 * `1` - Rotational Velocity
-* `2` - Temperature
+* `2` - Temperature (Fahrenheit)
 * `3` - Region time
 * `4` - Available power
 * `5` - Attached part size
 * `6` - Position in the region
-* `7` - ???
+* `7` - Possibly Temperature in Celsius
 * `8` - Orientation of the instrument
