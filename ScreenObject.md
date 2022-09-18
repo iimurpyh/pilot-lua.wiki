@@ -1,4 +1,4 @@
-An object created on a [[Screen]].
+An object created on a [[Screen]]. You can edit the properties as if it was a normal table. Ex: Text.Size = UDim2.new(1, 0, 1, 0)
 
 ## Table of contents
 
