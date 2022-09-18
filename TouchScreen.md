@@ -16,4 +16,8 @@ ___
 
 ## `Event "CursorMoved" (boolean Pressed, number X, string Player, number Y)`
 
-> When a player moves their mouse over the screen, this event is fired.
+> Fired when a player moves their cursor on the screen.
+
+## `Event "CursorPressed" (boolean Pressed, number X, string Player, number Y)`
+
+> Fired when a player left clicks on the screen.
