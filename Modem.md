@@ -31,6 +31,12 @@ ___
 
 ___
 
+## `void Modem:RealPostRequest(string domain, string data, boolean AsyncBool, function transformFunction, table optionalHeaders)`
+
+> Creates a real POST request to the world wide web.
+
+___
+
 ## `Event "MessageSent" (string data)`
 
 > Fired when the Modem receives a message from another modem with the same [NetworkId](#).
