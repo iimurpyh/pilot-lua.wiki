@@ -8,7 +8,7 @@
   * [[Microcontroller Globals|Microcontroller-Globals]]
   * [[Roblox Globals|Roblox-Globals]]
 
-## Part objects
+## Part method & events
 
 * [[Part]]
   * [[Part.ClassName|Part#string-partclassname]]
@@ -75,7 +75,7 @@
   * [[Dispenser]]
     * [[Dispenser:Dispense()|Dispenser#void-dispenserdispense]]
 
-## Additional objects
+## Objects
 
 Additional objects used in [[Microcontrollers|Microcontroller]]
 
