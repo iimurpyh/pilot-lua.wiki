@@ -17,13 +17,13 @@ ___
 
 ## `void Modem:PostRequest(string domain, string data)`
 
-> Posts `data` on domain `domain`. ~~Locking microcontrollers prevents peeking.~~
+> Posts `data` on `domain`. ~~Locking microcontrollers prevents peeking.~~
 
 ___
 
 ## `string Modem:GetRequest(string domain)`
 
-> Gets the data listed on the `domain`.
+> Gets the data listed on `domain`.
 
 ___
 
