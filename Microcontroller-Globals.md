@@ -41,9 +41,9 @@ ___
 
 This example gets all Switches connected to port 1 and toggles each to be active.
 ```lua
-local switches = GetPartsFromPort(1, "Switch") -- Gets all parts on port 1 with the type "Switch"
-for _, switch in ipairs(switches) do -- Loops over each switch in the list of switches
-    switch:Configure( { SwitchValue = true } ) -- Sets all switches' SwitchValue options to be on, so each switch is made active
+local switches = GetPartsFromPort(1, "Switch") -- Gets all switches on port 1.
+for _, switch in ipairs(switches) do -- Loops over each switch in the list of switches.
+    switch:Configure({ SwitchValue = true }) -- Toggles all switches.
 end
 ```
 
