@@ -15,7 +15,7 @@ ___
 > ```lua
 > {
 >  [string PLAYER_NAME] = Vector3 VECTOR3_POSITION;
->  -- ...
+>  ...
 > }
 > ```
 > where `PLAYER_NAME` is the player's name, and `VECTOR3_POSITION` is the position of the player
