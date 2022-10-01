@@ -2,7 +2,7 @@ Roblox globals and libraries accessible to microcontrollers.
 
 ## Table of contents
 
-* [Basic](#basic)
+* [Base](#base)
   * [`number tick()`](#number-tick)
   * [`void print(any...)`](#void-printany-todo)
 * [task](#task)
@@ -24,7 +24,7 @@ Roblox globals and libraries accessible to microcontrollers.
   * [`void spawn(function callback)`](#deprecated-void-spawnfunction-callback)
 
 
-## Basic
+## Base
 
 ___
 
