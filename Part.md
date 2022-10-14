@@ -3,7 +3,7 @@ The base type for all objects.
 ## Table of contents
 
 ### Properties
-* [`string Part.ClassName`](#properties)
+* [`string Part.ClassName`](#string-partclassname)
 
 ### Methods
 * [`Color3 Part:GetColor()`](#color3-partgetcolor-in-unstable)
@@ -16,8 +16,8 @@ The base type for all objects.
 * [`Event "Triggered"`](#event-triggered)
 * [`Event "Configured"`](#event-configured)
 
-# Properties
 ___
+# Properties
 
 ## `string Part.ClassName`
 
@@ -25,6 +25,7 @@ ___
 Ex: `Port`, `Screen`.
 
 ___
+# Methods
 
 ## `Color3 Part:GetColor()` <sup>[IN UNSTABLE]</sup>
 
@@ -53,6 +54,7 @@ ___
 
 > Connects to an event on a part. Some parts have special events.
 ___
+# Events
 
 ## `Event "Triggered"`
 
