@@ -3,7 +3,7 @@ The base type for all objects.
 ## Table of contents
 
 ### Properties
-* [`string Part.ClassName`](#string-partclassname)
+* [`string Part.ClassName`](#properties)
 
 ### Methods
 * [`Color3 Part:GetColor()`](#color3-partgetcolor-in-unstable)
@@ -16,6 +16,7 @@ The base type for all objects.
 * [`Event "Triggered"`](#event-triggered)
 * [`Event "Configured"`](#event-configured)
 
+# Properties
 ___
 
 ## `string Part.ClassName`
@@ -46,14 +47,17 @@ ___
 ## `void Part:Configure(Dictionary properties)`
 
 > Updates the part's configuration options.
+___
 
 ## `void? Part:Connect(string Event, function callback)`
 
 > Connects to an event on a part. Some parts have special events.
+___
 
 ## `Event "Triggered"`
 
 > An event which fires when the part is triggered.
+___
 
 ## `Event "Configured"`
 
@@ -62,9 +66,17 @@ ___
 ___
 
 ### Code examples
-
-- Toggles the switch on/off.
 ```lua
-local switch = GetPartFromPort(1, "Switch") -- Get the switch that is connected to the port with ID 1.
-switch:Configure({ SwitchValue = true }) -- Enable the switch.
+local switch = GetPartFromPort(1, "Switch") --> Get the switch that is connected to the port with ID 1.
+switch:Configure({ SwitchValue = true }) --> Enable the switch.
+```
+
+```lua
+local port1 = GetPort(1) --> Get the Port part with ID 1
+local port2 = GetPort(2)
+
+--> When port 1 gets triggered, it triggers port 2.
+port1:Connect("Triggered", function()
+  port2:Trigger()
+end)
 ```
