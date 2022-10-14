@@ -1,4 +1,4 @@
-The Gyro part actively aims itself towards a target. It can be used to create missiles which follow the player.
+The Gyroscope actively seeks and aims itself to the seek result. It can alternatively be used to point at Vector3 coordinates. The gyro constantly applies force.
 
 ## Table of Contents
 
@@ -9,4 +9,4 @@ ___
 
 ## `void Gyro:PointAt(Vector3 position)`
 
-> Points the Gyro at the given `position`.
+> Points the Gyro at the given Vector3 `position`.
