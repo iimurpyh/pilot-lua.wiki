@@ -13,8 +13,8 @@ The base type for all objects.
 * [`void Part:Connect(string Event, function callback)`](#void-partconnectstring-eventname-function-callback)
 
 ### Events
-* [`Event "Triggered"`](#event-triggered)
-* [`Event "Configured"`](#event-configured)
+* [`Part.Triggered`](#part-triggered)
+* [`Part.Configured`](#part-configured)
 
 ___
 # Properties
@@ -56,12 +56,12 @@ ___
 ___
 # Events
 
-## `Event "Triggered"`
+## `Part.Triggered`
 
 > An event which fires when the part is triggered.
 ___
 
-## `Event "Configured"`
+## `Part.Configured`
 
 > An event which fires when the part is configured.
 
