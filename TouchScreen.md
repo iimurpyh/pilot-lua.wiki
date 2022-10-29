@@ -14,16 +14,16 @@ ___
 
 > Returns all [[Cursor]]s on the TouchScreen.
 
-## `Event "CursorMoved" (boolean Pressed, number X, string Player, number Y)`
+## `Event "CursorMoved" (Cursor cursor)`
 
 > Fired when a player moves their cursor on the screen.
 
-## `Event "CursorPressed" (boolean Pressed, number X, string Player, number Y)`
+## `Event "CursorPressed" (Cursor cursor)`
 
 > Fired when a player left clicks on the screen.
 > `Pressed` will always be true.
 
-## `Event "CursorReleased" (boolean Pressed, number X, string Player, number Y)`
+## `Event "CursorReleased" (Cursor cursor)`
 
 > Fired when a player releases the left click button on the screen.
 > `Pressed` will always be false.
