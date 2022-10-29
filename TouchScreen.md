@@ -21,9 +21,7 @@ ___
 ## `Event "CursorPressed" (Cursor cursor)`
 
 > Fired when a player left clicks on the screen.
-> `Pressed` will always be true.
 
 ## `Event "CursorReleased" (Cursor cursor)`
 
 > Fired when a player releases the left click button on the screen.
-> `Pressed` will always be false.
