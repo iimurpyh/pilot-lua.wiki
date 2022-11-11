@@ -16,7 +16,7 @@
   * [[Part:GetSize()|Part#vector3-partgetsize-in-unstable]]
   * [[Part:Trigger()|Part#void-parttrigger]]
   * [[Part:Configure()|Part#void-partconfiguredictionary-properties]]
-  * [[Part:Connect()|Part#void-partconnectstring-event-function-callback]]
+  * [[Part:Connect()|Part#eventconnection-partconnectstring-event-function-callback]]
   * [[Part.Triggered|Part#event-parttriggered]]
   * [[Part.Configured|Part#event-partconfigured]]
   * [[Gyro]]
