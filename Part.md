@@ -10,7 +10,7 @@ The base type for all objects.
 * [`Vector3 Part:GetSize()`](#vector3-partgetsize-in-unstable)
 * [`void Part:Trigger()`](#void-parttrigger)
 * [`void Part:Configure(dictionary properties)`](#void-partconfiguredictionary-properties)
-* [`void Part:Connect(string Event, function callback)`](#void-partconnectstring-eventname-function-callback)
+* [`EventConnection Part:Connect(string Event, function callback)`](#eventconnection-partconnectstring-eventname-function-callback)
 
 ### Events
 * [`Event Part.Triggered`](#event-part-triggered)
@@ -50,7 +50,7 @@ ___
 > Updates the part's configuration options.
 ___
 
-## `void? Part:Connect(string Event, function callback)`
+## `EventConnection Part:Connect(string Event, function callback)`
 
 > Connects to an event on a part. Some parts have special events.
 ___
