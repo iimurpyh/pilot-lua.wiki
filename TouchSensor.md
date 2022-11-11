@@ -3,9 +3,9 @@ A part which detects touch interactions from other parts. ~~Usually used to make
 ## Table of Contents
 
 ### Events
-* [`Event "Touched"`](#event-touched)
+* [`Event TouchSensor.Touched`](#event-touchsensortouched)
 
 ___
 
-## `Event "Touched"`
+## `Event TouchSensor.Touched`
 > Fires when the touch sensor is touched by something. The object or the touch sensor itself must be unanchored.
