@@ -91,8 +91,6 @@ Additional objects used in [[Microcontrollers|Microcontroller]]
   * [[Cursor.Player|Cursor#string-cursorplayer]]
   * [[Cursor.Pressed|Cursor#boolean-cursorpressed]]
 * [[RegionInfo]]
-* Body (DEPRECATED)
-* System (DEPRECATED)
 
 ## Public Resources
 
