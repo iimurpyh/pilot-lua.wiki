@@ -90,7 +90,7 @@ Additional objects used in [[Microcontrollers|Microcontroller]]
   * [[Cursor.Y|Cursor#int-cursory]]
   * [[Cursor.Player|Cursor#string-cursorplayer]]
   * [[Cursor.Pressed|Cursor#boolean-cursorpressed]]
-* [[CoordinateInfo]]
+* [[RegionInfo]]
 * Body (DEPRECATED)
 * System (DEPRECATED)
 
