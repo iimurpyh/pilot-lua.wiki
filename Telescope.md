@@ -3,10 +3,10 @@ A part which can be used to get information about far away places.
 ## Table of contents
 
 ### Methods
-* [`CoordinateInfo GetCoordinate()`](#coordinateinfo-getcoordinateint)
+* [`RegionInfo Telescope:GetCoordinate()`](#coordinateinfo-telescopegetcoordinateint)
 
 ___
 
-## `CoordinateInfo GetCoordinate()`
+## `CoordinateInfo Telescope:GetCoordinate()`
 
-> Gets the [[CoordinateInfo]] of the telescope's configured coordinates.
+> Gets the [[RegionInfo]] of the telescope's configured coordinates.
