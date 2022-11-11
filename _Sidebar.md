@@ -63,7 +63,7 @@
     * [[StarMap:GetBodies()|StarMap#body-starmapgetbodies]]
     * [[StarMap:GetSystems()|StarMap#system-starmapgetsystems]]
   * [[Telescope]]
-    * [[Telescope:GetCoordinate()|Telescope#coordinateinfo-telescopegetcoordinateint-x1-int-y1-int-x2-int-y2]]
+    * [[Telescope:GetCoordinate()|Telescope#regioninfo-telescopegetcoordinateint-x1-int-y1-int-x2-int-y2]]
   * [[Speaker]]
     * [[Speaker:PlaySound()|Speaker#void-speakerplaysoundint-soundid]]
     * [[Speaker:ClearSounds()|Speaker#void-speakerclearsounds]]
