@@ -79,6 +79,8 @@
 
 Additional objects used in [[Microcontrollers|Microcontroller]]
 
+* [[EventConnection]]
+  * [[EventConnection:Unbind()|EventConnection#void-eventconnectionunbind]]
 * [[ScreenObject]]
   * [[ScreenObject:ChangeProperties()|ScreenObject#void-screenobjectchangepropertiesdictionary-properties]]
 * [[Cursor]]
