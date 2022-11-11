@@ -1,4 +1,4 @@
-A part which detects touch interactions from other parts. ~~Usually used to make landmines.~~
+A part which detects touch interactions from other parts.
 
 ## Table of Contents
 
