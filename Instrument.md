@@ -19,5 +19,5 @@ ___
 * `4` - Available power
 * `5` - Attached part size
 * `6` - Position in the region
-* `7` - Possibly Temperature in Celsius
+* `7` - Temperature in Celsius
 * `8` - Orientation of the instrument
