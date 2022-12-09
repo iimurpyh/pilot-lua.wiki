@@ -23,7 +23,7 @@ ___
 
 ___
 
-## `Event Keyboard.KeyPressed (KeyCode key, string keyString, UserInputState state, string Player)`
+## `Event "KeyPressed" (KeyCode key, string keyString, UserInputState state, string Player)`
 
 > An event which fires when a player sitting on a Seat connected to the Keyboard presses a key.
 `keyString` is the key pressed as a string (for example, `a` if the player pressed A.) If shift is held, the keyString will be capitalized. If the key is non-printable (i.e. shift or backspace) `keyString` will be nil.
@@ -31,7 +31,7 @@ ___
 
 ___
 
-## `Event Keyboard.TextInputted (string text, string Player)`
+## `Event "TextInputted" (string text, string Player)`
 
 > An event that fires when a player inputs text and presses "Enter" (or "Return") on the keyboard.
 
