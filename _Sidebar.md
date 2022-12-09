@@ -17,15 +17,15 @@
   * [[Part:Trigger()|Part#void-parttrigger]]
   * [[Part:Configure()|Part#void-partconfiguredictionary-properties]]
   * [[Part:Connect()|Part#eventconnection-partconnectstring-event-function-callback]]
-  * [[Part.Triggered|Part#event-parttriggered]]
-  * [[Part.Configured|Part#event-partconfigured]]
+  * [[Evt Triggered|Part#event-triggered]]
+  * [[Evt Configured|Part#event-configured]]
   * [[Gyro]]
     * [[Gyro:PointAt()|Gyro#void-gyropointatvector3-position]]
   * [[Keyboard]]
     * [[Keyboard:SimulateKeyPress()|Keyboard#void-keyboardsimulatekeypressstring-key-string-player]]
     * [[Keyboard:SimulateTextInput()|Keyboard#void-keyboardsimulatetextinputstring-input-string-player]]
-    * [[Keyboard.KeyPressed|Keyboard#event-keyboardkeypressedkeycode-key-string-player]]
-    * [[Keyboard.TextInputted|Keyboard#event-keyboardtextinputtedstring-text-string-player]]
+    * [[Evt KeyPressed|Keyboard#event-keypressedkeycode-key-string-player]]
+    * [[Evt TextInputted|Keyboard#event-textinputtedstring-text-string-player]]
   * [[Microphone]]
     * [[Microphone.Chatted|Microphone#event-microphonechattedstring-player-string-message]]
   * [[LifeSensor]]
@@ -74,6 +74,8 @@
   * [[Microcontroller]]
   * [[Dispenser]]
     * [[Dispenser:Dispense()|Dispenser#void-dispenserdispense]]
+  * [[Servo]]
+    * [[Servo:SetAngle()|Servo#void-servosetangle]]
 
 ## Objects
 
