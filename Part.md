@@ -14,8 +14,8 @@ I suggest you (whoever is editing the events) stop editing the event names becau
 * [`EventConnection Part:Connect(string Event, function callback)`](#eventconnection-partconnectstring-eventname-function-callback)
 
 ### Events
-* [`Event Part.Triggered`](#event-part-triggered)
-* [`Event Part.Configured`](#event-part-configured)
+* [`Event "Triggered"`](#event-triggered)
+* [`Event "Configured"`](#event-configured)
 
 ___
 # Properties
