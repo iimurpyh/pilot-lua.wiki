@@ -27,7 +27,7 @@
     * [[Evt KeyPressed|Keyboard#event-keypressedkeycode-key-string-player]]
     * [[Evt TextInputted|Keyboard#event-textinputtedstring-text-string-player]]
   * [[Microphone]]
-    * [[Microphone.Chatted|Microphone#event-microphonechattedstring-player-string-message]]
+    * [[Evt Chatted|Microphone#event-chattedstring-player-string-message]]
   * [[LifeSensor]]
     * [[LifeSensor:GetReading()|LifeSensor#dictionary-lifesensorgetreading]]
   * [[Instrument]]
