@@ -11,7 +11,7 @@ A part which is used to communicate data between other modems.
 
 
 ### Events
-* [`Event Modem.MessageSent (string data)`](#event-messagesentstring-data)
+* [`Event "MessageSent" (string data)`](#event-messagesentstring-data)
 
 ___
 
@@ -39,6 +39,6 @@ ___
 
 ___
 
-## `Event Modem.MessageSent (string data)`
+## `Event "MessageSent" (string data)`
 
 > Fired when the Modem receives a message from another modem with the same [NetworkId](#).
