@@ -7,8 +7,8 @@ A device which allows you to get player input using a keyboard-like interface.
 * [`void Keyboard:SimulateTextInput(string? input, string Player)`](#void-keyboardsimulatetextinputstring-input-string-player)
 
 ### Events
-* [`Event Keyboard.KeyPressed (KeyCode key, string keyString, UserInputState state, string Player)`](#event-keyboardkeypressedkeycode-key-string-keystring-userinputstate-state-string-player)
-* [`Event Keyboard.TextInputted (string text, string Player)`](#event-keyboardtextinputtedstring-text-string-player)
+* [`Event "KeyPressed" (KeyCode key, string keyString, UserInputState state, string Player)`](#event-keypressedkeycode-key-string-keystring-userinputstate-state-string-player)
+* [`Event "TextInputted" (string text, string Player)`](#event-textinputtedstring-text-string-player)
 ___
 
 ## `void Keyboard:SimulateKeyPress(string? key, string Player)`
