@@ -13,8 +13,8 @@ The base type for all objects.
 * [`EventConnection Part:Connect(string Event, function callback)`](#eventconnection-partconnectstring-eventname-function-callback)
 
 ### Events
-* [`Event "Triggered"`](#event-triggered)
-* [`Event "Configured"`](#event-configured)
+* [`Part.Triggered`](#eventtriggered)
+* [`Part.Configured`](#partconfigured)
 
 ___
 # Properties
