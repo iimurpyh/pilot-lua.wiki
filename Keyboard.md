@@ -7,8 +7,8 @@ A device which allows you to get player input using a keyboard-like interface.
 * [`void Keyboard:SimulateTextInput(string? input, string Player)`](#void-keyboardsimulatetextinputstring-input-string-player)
 
 ### Events
-* [`Event "KeyPressed" (KeyCode key, string keyString, UserInputState state, string Player)`](#event-keypressedkeycode-key-string-keystring-userinputstate-state-string-player)
-* [`Event "TextInputted" (string text, string Player)`](#event-textinputtedstring-text-string-player)
+* [`Keyboard.KeyPressed (KeyCode key, string keyString, UserInputState state, string Player)`](#event-keypressedkeycode-key-string-keystring-userinputstate-state-string-player)
+* [`Keyboard.TextInputted (string text, string Player)`](#keyboardtextinputtedstring-text-string-player)
 ___
 
 ## `void Keyboard:SimulateKeyPress(string? key, string Player)`
@@ -23,7 +23,7 @@ ___
 
 ___
 
-## `Event "KeyPressed" (KeyCode key, string keyString, UserInputState state, string Player)`
+## `Keyboard.KeyPressed (KeyCode key, string keyString, UserInputState state, string Player)`
 
 > An event which fires when a player sitting on a Seat connected to the Keyboard presses a key.
 `keyString` is the key pressed as a string (for example, `a` if the player pressed A.) If shift is held, the keyString will be capitalized. If the key is non-printable (i.e. shift or backspace) `keyString` will be nil.
@@ -31,7 +31,7 @@ ___
 
 ___
 
-## `Event "TextInputted" (string text, string Player)`
+## `Keyboard.TextInputted (string text, string Player)`
 
 > An event that fires when a player inputs text and presses "Enter" (or "Return") on the keyboard.
 
