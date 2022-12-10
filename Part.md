@@ -1,5 +1,4 @@
 The base type for all objects.
-I suggest you (whoever is editing the events) stop editing the event names because it raises confusion.
 
 ## Table of contents
 
@@ -57,12 +56,12 @@ ___
 ___
 # Events
 
-## `Event "Triggered"`
+## `Event Part.Triggered`
 
 > An event which fires when the part is triggered.
 ___
 
-## `Event "Configured"`
+## `Event Part.Configured`
 
 > An event which fires when the part is configured.
 
