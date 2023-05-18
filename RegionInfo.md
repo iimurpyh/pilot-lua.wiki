@@ -10,6 +10,7 @@ Returns information about a celestial object.
 * [`boolean TidallyLocked`](#boolean-tidallylocked)
 * [`table Resources`](#table-resources)
 * [`number Gravity`](#number-gravity)
+* [`number Temperature`](#number-temperature)
 * [`number BeaconCount`](#number-beaconcount)
 * [`boolean HasRings`](#boolean-hasrings)
 
@@ -33,6 +34,9 @@ Returns information about a celestial object.
 
 ## `number Gravity`
 > Gravity of the planet.
+
+## `number Temperature`
+> The atmospheric temperature of the planet in Fahrenheit. 
 
 ## `number BeaconCount`
 > Number of active beacons in the region.
