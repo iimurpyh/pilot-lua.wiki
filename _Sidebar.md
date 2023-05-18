@@ -100,6 +100,7 @@ Additional objects used in [[Microcontrollers|Microcontroller]]
   * [[RegionInfo.TidallyLocked|RegionInfo#boolean-tidallylocked]]
   * [[RegionInfo.Resources|RegionInfo#table-resources]]
   * [[RegionInfo.Gravity|RegionInfo#number-gravity]]
+  * [[RegionInfo.Temperature|RegionInfo#number-temperature]]
   * [[RegionInfo.BeaconCount|RegionInfo#number-beaconcount]]
   * [[RegionInfo.HasRings|RegionInfo#boolean-hasrings]]
 
