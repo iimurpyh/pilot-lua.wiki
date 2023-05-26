@@ -3,7 +3,7 @@ A part that logs information about the region it is in while active.
 ## Table of contents
 
 ### Methods
-* [`RegionLog BlackBox:GetLogs()`](#regionlog-blackbox)
+* [`RegionLog BlackBox:GetLogs()`](#regionlog-blackboxgetlogs)
 
 ___
 
