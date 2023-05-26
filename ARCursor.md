@@ -17,43 +17,43 @@ An object returned by [[ARController:GetCursor()|ARController#arcursor-arcontrol
 
 ___
 
-# `CFrame ARCursor.Hit`
+## `CFrame ARCursor.Hit`
 
 > The CFrame of the mouse's position in 3D space.
 
 ___
 
-# `CFrame ARCursor.Origin`
+## `CFrame ARCursor.Origin`
 
 > A CFrame indicating where the mouse originated from.
 
 ___
 
-# `dictionary? ARCursor.Target`
+## `dictionary? ARCursor.Target`
 
 > A dictionary containing information about the mouse's target, or `nil`.
 
 ___
 
-# `Ray ARCursor.UnitRay`
+## `Ray ARCursor.UnitRay`
 
 > A Ray directed towards the mouse's position in 3D space.
 
 ___
 
-# `CFrame ARCursor.WorldPosition`
+## `CFrame ARCursor.WorldPosition`
 
 > The Vector3 position of the mouse in AR space. Identical to `ARCursor.Hit.Position`
 
 ___
 
-# `CFrame ARCursor.ScreenPosition`
+## `CFrame ARCursor.ScreenPosition`
 
 > A Vector2 representing the current mouse location on the player's screen relative to the top left corner.
 
 ___
 
-# `dictionary ARCursor.UserInput`
+## `dictionary ARCursor.UserInput`
 
 > A dictionary containing information about the user's input, formatted like so:
 > ```lua
@@ -75,19 +75,19 @@ ___
 
 ___
 
-# `Vector2 ARCursor.MouseDelta`
+## `Vector2 ARCursor.MouseDelta`
 
 > The change in pixels of the mouse in the last rendered frame as a Vector2. Influenced by client mouse sensitivity settings.
 
 ___
 
-# `dictionary ARCursor.UserCFrames`
+## `dictionary ARCursor.UserCFrames`
 
 > A dictionary containing the positions and orientations of a VR device. More info pending.
 
 ___
 
-# `dictionary ARCursor.Camera`
+## `dictionary ARCursor.Camera`
 
 > A dictionary containing information about the user's camera, formatted like so:
 > ```lua
