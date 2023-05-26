@@ -4,7 +4,7 @@ A part which can be used to get information about far away places.
 
 ### Methods
 * [`RegionInfo Telescope:GetCoordinate()`](#coordinateinfo-telescopegetcoordinate)
-* [`void Telescope:WhenRegionLoads()`](#void-telescopewhenregionloads)
+* [`void Telescope:WhenRegionLoads()`](#void-telescopewhenregionloadscallback)
 
 ___
 
