@@ -76,6 +76,8 @@
     * [[Dispenser:Dispense()|Dispenser#void-dispenserdispense]]
   * [[Servo]]
     * [[Servo:SetAngle()|Servo#void-servosetangle]]
+  * [[BlackBox]]
+    * [[BlackBox:GetLogs()|BlackBox#regionlog-getlogs]]
 
 ## Objects
 
@@ -103,6 +105,7 @@ Additional objects used in [[Microcontrollers|Microcontroller]]
   * [[RegionInfo.Temperature|RegionInfo#number-temperature]]
   * [[RegionInfo.BeaconCount|RegionInfo#number-beaconcount]]
   * [[RegionInfo.HasRings|RegionInfo#boolean-hasrings]]
+* [[RegionLog]]
 
 ## Public Resources
 
