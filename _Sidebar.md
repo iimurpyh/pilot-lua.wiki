@@ -77,7 +77,7 @@
   * [[Servo]]
     * [[Servo:SetAngle()|Servo#void-servosetangle]]
   * [[BlackBox]]
-    * [[BlackBox:GetLogs()|BlackBox#regionlog-getlogs]]
+    * [[BlackBox:GetLogs()|BlackBox#blackboxregionlog-getlogs]]
 
 ## Objects
 
