@@ -1,4 +1,3 @@
-# ARCursor Page
 An object returned by [[ARController:GetCursor()|ARController#arcursor-arcontrollergetcursor]] and [[ARController:GetCursors()|ARController#arcursor-arcontrollergetcursors]]
 
 ## Table of contents
