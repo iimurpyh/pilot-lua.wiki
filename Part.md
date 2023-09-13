@@ -29,8 +29,7 @@ ___
 
 ## `string Part.GUID`
 
-> A [Globally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) that represents this part. Almost exclusively for internal use, although getting the GUID of a part can sometimes be useful with specific applications of GetPartFromPort.
-
+> A [Globally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) that represents this part. Mostly for internal use. However, a part's GUID can be used with GetPartFromPort to make a reference to its attached parts.
 ___
 # Methods
 
