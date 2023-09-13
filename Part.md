@@ -4,6 +4,7 @@ The base type for all objects.
 
 ### Properties
 * [`string Part.ClassName`](#string-partclassname)
+* [`string Part.GUID`](#string-partclassname)
 
 ### Methods
 * [`Color3 Part:GetColor()`](#color3-partgetcolor-in-unstable)
@@ -23,6 +24,12 @@ ___
 
 > A string representing the type of the object.
 Ex: `Port`, `Screen`.
+
+___
+
+## `string Part.GUID`
+
+> A [Globally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) that represents this part. Almost exclusively for internal use, although getting the GUID of a part can sometimes be useful with specific applications of GetPartFromPort.
 
 ___
 # Methods
