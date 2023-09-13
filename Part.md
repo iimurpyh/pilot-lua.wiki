@@ -4,7 +4,7 @@ The base type for all objects.
 
 ### Properties
 * [`string Part.ClassName`](#string-partclassname)
-* [`string Part.GUID`](#string-partclassname)
+* [`string Part.GUID`](#string-partguid)
 
 ### Methods
 * [`Color3 Part:GetColor()`](#color3-partgetcolor-in-unstable)
