@@ -57,6 +57,8 @@
     * [[Screen:CreateElement()|Screen#screenobject-screencreateelementstring-classname-dictionary-properties]]
   * [[TouchSensor]]
     * [[Evt Touched|TouchSensor#event-touched]]
+  * [[Button]]
+    * [[Evt OnClick|Button#event-onclick]]
   * [[Rail]]
     * [[Rail:SetPosition()|Rail#void-railsetpositionint-depth]]
   * [[StarMap]]
