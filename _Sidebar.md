@@ -77,7 +77,7 @@
   * [[Dispenser]]
     * [[Dispenser:Dispense()|Dispenser#void-dispenserdispense]]
   * [[Faucet]]
-    * [[Faucet:Dispense()|Dispenser#void-faucetdispense]]
+    * [[Faucet:Dispense()|Faucet#void-faucetdispense]]
   * [[Servo]]
     * [[Servo:SetAngle()|Servo#void-servosetangle]]
   * [[BlackBox]]
