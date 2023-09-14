@@ -31,7 +31,7 @@
   * [[LifeSensor]]
     * [[LifeSensor:GetReading()|LifeSensor#dictionary-lifesensorgetreading]]
   * [[Instrument]]
-    * [[Instrument:GetReading()|Instrument#number-instrumentgetreadingint-typeidnil]]
+    * [[Instrument:GetReading()|Instrument#any-instrumentgetreadingint-typeidnil]]
   * [[EnergyShield]]
     * [[EnergyShield:GetShieldHealth()|EnergyShield#number-energyshieldgetshieldhealth]]
   * [[Disk]]
