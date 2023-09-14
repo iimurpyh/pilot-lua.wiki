@@ -25,7 +25,7 @@ ___
 
 > Gets a part from the port number you specify and the part type. One port can be attached to multiple parts, and `partType` selects which one based on its type (e.g. `"Screen"`).
 >
-> The `port` argument lets you specify which port you want to find the part in by its ID. You can see and change a port's ID by configuring it. You can also pass a [Part](https://github.com/iimurpyh/pilot-lua/wiki/Part) to search for things which are attached to it. The function considers any table with an index of `GUID` to be a Part, so you can also do something like `GetPartFromPort({guid = SandboxID})` to get parts attached directly to the microcontroller.
+> The `port` argument lets you specify which port you want to find the part in by its ID. You can see and change a port's ID by configuring it. You can also pass a [Part](https://github.com/iimurpyh/pilot-lua/wiki/Part) to search for things which are attached to it. The function considers any table with an index of `GUID` to be a Part, so you can also do something like `GetPartFromPort({GUID = SandboxID}, partType)` to get parts attached directly to the microcontroller.
 
 #### Code example
 
