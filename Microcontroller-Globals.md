@@ -3,11 +3,14 @@ Microcontroller-specific globals. These are the bridge from the code to the game
 ## Table of contents
 
 * [Getting parts](#getting-parts)
-  * [`Part GetPartFromPort(int port, string partType)`](#part-getpartfromportint-port-string-parttype)
+  * [`Part GetPartFromPort(int | Part port, string partType)`](#part-getpartfromportint-port-string-parttype)
   * [`Part GetPartsFromPort(int port, string partType)`](#array-getpartsfromportint-port-string-parttype)
 * [Ports](#ports)
   * [`Port GetPort(int port)`](#port-getportint-port)
   * [`void TriggerPort(int port)`](#void-triggerportint-port)
+* [Global Values](#global-values]
+  * [`string SandboxID`](#string-sandboxid)
+  * [`string SandboxRunID`](#string-sandboxrunid)
 * [Miscellaneous](#miscellaneous)
   * [`void Beep(number pitch)`](#void-beepfloat-pitch)
   * [`table JSONDecode(string json)`](#table-jsondecodestring-json)
@@ -17,11 +20,11 @@ ___
 
 ## Getting parts
 
-### `Part GetPartFromPort(int port, string partType)`
+### `Part GetPartFromPort(int | Part port, string partType)`
 
 > Gets a part from the port number you specify and the part type. One port can be attached to multiple parts, and `partType` selects which one based on its type (e.g. `"Screen"`).
 >
-> The port number is a Configurable property on the Port part. This is how you can tell your microcontroller which port you want to use.
+> The `port` argument lets you specify which port you want to find the part in by its ID. You can see and change a port's ID by configuring it. You can also pass a [Part](https://github.com/iimurpyh/pilot-lua/wiki/Part) to search for things which are attached to it. The function considers any table with an index of `GUID` to be a Part, so you can also do something like `GetPartFromPort({guid = SandboxID})` to get parts attached directly to the microcontroller.
 
 #### Code example
 
@@ -60,6 +63,18 @@ ___
 ### `void TriggerPort(int port)`
 
 > Triggers a `Port` with the port number you input. This is the same port number from `GetPartsFromPort`.
+
+___
+
+## Global Values
+
+### `string SandboxID`
+
+> The [GUID](https://github.com/iimurpyh/pilot-lua/wiki/Part#string-partguid) of the microcontroller running this code.
+
+### `number SandboxRunID`
+
+> A randomly generated numeric ID that represents the current running microcontroller script. Each time the microcontroller is ran this value will be randomized, so it is a good choice for generating unique [random seeds](https://create.roblox.com/docs/reference/engine/libraries/math#randomseed).
 
 ___
 
