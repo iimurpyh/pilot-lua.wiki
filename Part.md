@@ -62,12 +62,12 @@ ___
 ___
 # Events
 
-## `Event Part.Triggered`
+## `Event "Triggered"`
 
 > An event which fires when the part is triggered.
 ___
 
-## `Event Part.Configured`
+## `Event "Configured"`
 
 > An event which fires when the part is configured.
 
