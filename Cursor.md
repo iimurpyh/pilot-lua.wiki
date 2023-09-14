@@ -10,24 +10,24 @@ A Cursor object returned by [[TouchScreen:GetCursor()|TouchScreen#cursor-touchsc
 
 ___
 
-# `int Cursor.X`
+## `int Cursor.X`
 
 > The X position of the cursor in pixels as an integer.
 
 ___
 
-# `int Cursor.Y`
+## `int Cursor.Y`
 
 > The Y position of the cursor in pixels as an integer.
 
 ___
 
-# `string Cursor.Player`
+## `string Cursor.Player`
 
 > The name of the player the cursor belongs to.
 
 ___
 
-# `boolean Cursor.Pressed`
+## `boolean Cursor.Pressed`
 
 > Whether or not the player's left mouse button is held down.
