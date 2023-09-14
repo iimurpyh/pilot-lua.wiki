@@ -15,6 +15,7 @@ Microcontroller-specific globals. These are the bridge from the code to the game
   * [`void Beep(number pitch)`](#void-beepfloat-pitch)
   * [`table JSONDecode(string json)`](#table-jsondecodestring-json)
   * [`string JSONEncode(any data)`](#string-jsonencodetable-datatoencode)
+  * [`void Communicate()`](#void-communicate)
 
 ___
 
@@ -92,3 +93,7 @@ ___
 
 > Encodes the `data` you give as JSON. This can be used to store complex data as a simple string. A ton of modern web services use JSON.
 > JSON can only encode basic data, like numbers, strings, and tables. Anything else will just encode like `nil` does. That means that you cannot encode Instances, userdatas, functions, threads, etc.
+
+### `void Communicate()`
+
+> Unimplemented. Meant to be for cross-microcontroller communication, but it does nothing. Superceded by :Send() and :Receive() in unstable.
