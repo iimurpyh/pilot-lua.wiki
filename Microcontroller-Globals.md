@@ -8,7 +8,7 @@ Microcontroller-specific globals. These are the bridge from the code to the game
 * [Ports](#ports)
   * [`Port GetPort(int port)`](#port-getportint-port)
   * [`void TriggerPort(int port)`](#void-triggerportint-port)
-* [Global Values](#global-values]
+* [Global Values](#global-values)
   * [`string SandboxID`](#string-sandboxid)
   * [`string SandboxRunID`](#string-sandboxrunid)
 * [Miscellaneous](#miscellaneous)
