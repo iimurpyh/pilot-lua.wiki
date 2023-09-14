@@ -96,4 +96,4 @@ ___
 
 ### `void Communicate()`
 
-> Unimplemented. Meant to be for cross-microcontroller communication, but it does nothing. Superceded by :Send() and :Receive() in unstable.
+> Unimplemented. Meant to be for cross-microcontroller communication, but it does nothing. Replaced by :Send() and :Receive() in unstable.
