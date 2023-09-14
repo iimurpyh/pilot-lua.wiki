@@ -62,6 +62,8 @@
     * [[Evt Touched|TouchSensor#event-touched]]
   * [[Button]]
     * [[Evt OnClick|Button#event-onclick-string-player]]
+  * [[Light]]
+    * [[Light:SetColor()|Light#void-lightsetcolorcolor3-color]]
   * [[Rail]]
     * [[Rail:SetPosition()|Rail#void-railsetpositionint-depth]]
   * [[StarMap]]
