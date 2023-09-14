@@ -14,8 +14,8 @@ The base type for all objects.
 * [`EventConnection Part:Connect(string Event, function callback)`](#eventconnection-partconnectstring-eventname-function-callback)
 
 ### Events
-* [`Part.Triggered`](#eventtriggered)
-* [`Part.Configured`](#partconfigured)
+* [`Part.Triggered`](#event-triggered)
+* [`Part.Configured`](#event-configured)
 
 ___
 # Properties
