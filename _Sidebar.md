@@ -24,7 +24,7 @@
   * [[Keyboard]]
     * [[Keyboard:SimulateKeyPress()|Keyboard#void-keyboardsimulatekeypressstring-key-string-player]]
     * [[Keyboard:SimulateTextInput()|Keyboard#void-keyboardsimulatetextinputstring-input-string-player]]
-    * [[Evt KeyPressed|Keyboard#event-keypressed-keycode-key-string-player]]
+    * [[Evt KeyPressed|Keyboard#event-keypressed-keycode-key-string-keystring-userinputstate-state-string-player]]
     * [[Evt TextInputted|Keyboard#event-textinputted-string-text-string-player]]
   * [[Microphone]]
     * [[Evt Chatted|Microphone#event-chatted-string-player-string-message]]
