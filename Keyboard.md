@@ -31,7 +31,7 @@ ___
 
 ___
 
-## `Keyboard.TextInputted (string text, string Player)`
+## `Event "TextInputted" (string text, string Player)`
 
 > An event that fires when a player inputs text and presses "Enter" (or "Return") on the keyboard.
 
