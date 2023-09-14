@@ -3,7 +3,7 @@ Microcontroller-specific globals. These are the bridge from the code to the game
 ## Table of contents
 
 * [Getting parts](#getting-parts)
-  * [`Part GetPartFromPort(int | Part port, string partType)`](#part-getpartfromportint-port-string-parttype)
+  * [`Part GetPartFromPort(int | Part port, string partType)`](#part-getpartfromportint--part-port-string-parttype)
   * [`Part GetPartsFromPort(int port, string partType)`](#array-getpartsfromportint-port-string-parttype)
 * [Ports](#ports)
   * [`Port GetPort(int port)`](#port-getportint-port)
