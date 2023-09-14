@@ -58,7 +58,7 @@
   * [[TouchSensor]]
     * [[Evt Touched|TouchSensor#event-touched]]
   * [[Button]]
-    * [[Evt OnClick|Button#event-onclick]]
+    * [[Evt OnClick|Button#event-onclick-string-player]]
   * [[Rail]]
     * [[Rail:SetPosition()|Rail#void-railsetpositionint-depth]]
   * [[StarMap]]
