@@ -7,6 +7,7 @@
 * [[Globals]]
   * [[Microcontroller Globals|Microcontroller-Globals]]
   * [[Roblox Globals|Roblox-Globals]]
+* [[Coordinate Strings]]
 
 ## Part method & events
 
