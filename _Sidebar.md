@@ -14,6 +14,7 @@
   * [[Part.ClassName|Part#string-partclassname]]
   * [[Part.Position|Part#vector3-partposition]]
   * [[Part.CFrame|Part#cframe-partcframe]]
+  * [[Part.GUID|Part#string-partguid]]
   * [[Part:GetColor()|Part#color3-partgetcolor-in-unstable]]
   * [[Part:GetSize()|Part#vector3-partgetsize-in-unstable]]
   * [[Part:Trigger()|Part#void-parttrigger]]
