@@ -10,7 +10,7 @@ ___
 
 ## `CoordinateInfo Telescope:GetCoordinate()`
 
-> Gets the [[RegionInfo]] of the telescope's configured coordinates.
+> Gets the [[RegionInfo]] of the telescope's configured coordinates. Coordinates are provided in [[Coordinate String|Coordinate Strings]] format.
 
 ___
 
