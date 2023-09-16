@@ -5,6 +5,8 @@ The base type for all objects.
 ### Properties
 * [`string Part.ClassName`](#string-partclassname)
 * [`string Part.GUID`](#string-partguid)
+* [`Vector3 Part.Position`](#vector3-partposition)
+* [`CFrame Part.CFrame`](#cframe-partcframe)
 
 ### Methods
 * [`Color3 Part:GetColor()`](#color3-partgetcolor-in-unstable)
@@ -30,7 +32,21 @@ ___
 ## `string Part.GUID`
 
 > A [Globally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) that represents this part. Mostly for internal use. However, a part's GUID can be used with GetPartFromPort to make a reference to its attached parts.
+
 ___
+
+## `string Part.Position`
+
+> The part's [Position](https://create.roblox.com/docs/reference/engine/classes/BasePart#Position).
+
+___
+
+## `string Part.CFrame`
+
+> The part's [CFrame](https://create.roblox.com/docs/reference/engine/classes/BasePart#CFrame).
+
+___
+
 # Methods
 
 ## `Color3 Part:GetColor()` <sup>[IN UNSTABLE]</sup>
