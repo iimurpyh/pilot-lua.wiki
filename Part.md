@@ -31,7 +31,7 @@ ___
 
 ## `string Part.GUID`
 
-> A [Globally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) that represents this part. Mostly for internal use. However, a part's GUID can be used with GetPartFromPort to make a reference to its attached parts.
+> A [Globally Unique Identifier](https://en.wikipedia.org/wiki/Universally_unique_identifier) that represents this part. Mostly for internal use. However, a part's GUID can be used with [[GetPartFromPort|Microcontroller Globals#part-getpartfromportint--part-port-string-parttype]] to make a reference to its attached parts.
 
 ___
 
