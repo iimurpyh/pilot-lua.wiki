@@ -35,13 +35,13 @@ ___
 
 ___
 
-## `string Part.Position`
+## `Vector3 Part.Position`
 
 > The part's [Position](https://create.roblox.com/docs/reference/engine/classes/BasePart#Position).
 
 ___
 
-## `string Part.CFrame`
+## `CFrame Part.CFrame`
 
 > The part's [CFrame](https://create.roblox.com/docs/reference/engine/classes/BasePart#CFrame).
 
