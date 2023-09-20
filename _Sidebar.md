@@ -53,7 +53,7 @@
     * [[Modem:PostRequest()|Modem#void-modempostrequeststring-domain-string-data]]
     * [[Modem:GetRequest()|Modem#string-modemgetrequeststring-domain]]
     * [[Modem:SendMessage()|Modem#void-modemsendmessagestring-data-int-id]]
-    * [[Modem:RealPostRequest()|Modem#void-modemrealpostrequeststring-domain-string-data-boolean-asyncbool-function-transformfunction-table-optionalheaders]]
+    * [[Modem:RealPostRequest()|Modem#string-response-boolean-success-modemrealpostrequeststring-domain-string-data-boolean-asyncbool-function-transformfunction-table-optionalheaders]]
     * [[Evt MessageSent|Modem#event-messagesent-string-data]]
   * [[Screen]]
     * [[TouchScreen]]
