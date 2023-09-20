@@ -7,7 +7,7 @@ A part which is used to communicate data between other modems.
 * [`void Modem:PostRequest(string domain, string data)`](#void-modempostrequeststring-domain-string-data)
 * [`string Modem:GetRequest(string domain)`](#string-modemgetrequeststring-domain)
 * [`void Modem:SendMessage(string data, int id)`](#void-modemsendmessagestring-data-int-id)
-* [`void Modem:RealPostRequest(string domain, string data, boolean AsyncBool, function transformFunction, table optionalHeaders)`](#void-modemrealpostrequeststring-domain-string-data-boolean-asyncbool-function-transformfunction-table-optionalheaders)
+* [`string response, boolean success Modem:RealPostRequest(string domain, string data, boolean AsyncBool, function transformFunction, table optionalHeaders)`](#string-response-boolean-success-modemrealpostrequeststring-domain-string-data-boolean-asyncbool-function-transformfunction-table-optionalheaders)
 
 
 ### Events
@@ -33,7 +33,7 @@ ___
 
 ___
 
-## `void Modem:RealPostRequest(string domain, string data, boolean AsyncBool, function transformFunction, table optionalHeaders)`
+## `string response, boolean success Modem:RealPostRequest(string domain, string data, boolean AsyncBool, function transformFunction, table optionalHeaders)`
 
 > Creates a real POST request to the world wide web.
 
