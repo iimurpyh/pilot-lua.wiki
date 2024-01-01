@@ -63,8 +63,7 @@ ___
 
 ## `void Part:Trigger()`
 
-> Triggers functionality of the part.
-Ex: Hyperdrive => Warp, Switch => Toggle on/off.
+> Activates the internal `:Triggered` event of the part. Not all parts tie their trigger signal functionality to this event, so this method should be avoided when possible. [TriggerPort](https://github.com/iimurpyh/pilot-lua/wiki/Microcontroller-Globals#void-triggerportint-port) can be used to produce actual trigger signals, and you can sometimes avoid signals altogether with other methods like by configuring the SwitchValue of a toggleable part.
 ___
 
 ## `void Part:Configure(Dictionary properties)`
