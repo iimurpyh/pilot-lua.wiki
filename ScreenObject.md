@@ -5,7 +5,7 @@ An object created on a [[Screen]]. You can edit the properties as if it was a no
 ### Methods
 * [`void ScreenObject:ChangeProperties(dictionary properties)`](#void-screenobjectchangepropertiesdictionary-properties)
 * [`void ScreenObject:AddChild(ScreenObject child)`](#void-screenobjectaddchildscreenobject-child)
-* [`ScreenObject ScreenObject:Clone()`](#screenobject-screenobject-clone)
+* [`ScreenObject ScreenObject:Clone()`](#screenobject-screenobjectclone)
 * [`void ScreenObject:Destroy()`](#void-screenobjectdestroy)
 
 ___
