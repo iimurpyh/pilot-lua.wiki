@@ -5,7 +5,7 @@ An object created on a [[Screen]]. You can edit the properties as if it was a no
 ### Methods
 * [`void ScreenObject:ChangeProperties(dictionary properties)`](#void-screenobjectchangepropertiesdictionary-properties)
 * [`void ScreenObject:AddChild(ScreenObject child)`](#void-screenobjectaddchildscreenobject-child)
-* [`ScreenObject ScreenObject:Clone()](#screenobject-screenobject-clone)
+* [`ScreenObject ScreenObject:Clone()`](#screenobject-screenobject-clone)
 * [`void ScreenObject:Destroy()`](#void-screenobjectdestroy)
 
 ___
@@ -23,7 +23,7 @@ ___
 ___
 
 
-## `void ScreenObject ScreenObject:Clone()`
+## `ScreenObject ScreenObject:Clone()`
 
 > Create a copy of the ScreenObject and all its children, ignoring ScreenObjects that are not [Archivable](https://create.roblox.com/docs/reference/engine/classes/Instance#Archivable).
 
