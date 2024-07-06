@@ -35,7 +35,7 @@ ___
 
 ## `string response, boolean success Modem:RealPostRequest(string domain, string data, boolean AsyncBool, function transformFunction, table optionalHeaders)`
 
-> Creates a real POST request to the world wide web. Uses [HttpService:PostAsync](https://create.roblox.com/docs/reference/engine/classes/HttpService#PostAsync) internally, so see that function for more information. Yields by default; if `AsyncBool` is true, it instead runs asynchronously, calling the function provided by `transformFunction` with information about the completed request.
+> Creates a real POST request to the world wide web. Uses [HttpService:PostAsync](https://create.roblox.com/docs/reference/engine/classes/HttpService#PostAsync) internally, so see that function for more information. Yields by default; if `AsyncBool` is true, it instead runs asynchronously, calling the function provided by `transformFunction` with `response` and `success` as arguments.
 
 ___
 
