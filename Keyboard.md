@@ -43,7 +43,7 @@ local keyboard = GetPartFromPort(1, "Keyboard") --> Same deal here, but with a k
 local telescope = GetPartFromPort(1, "Telescope")
 
 keyboard:Connect("TextInputted", function(text) --> Attach the function to the event "TextInputted".
-  telescope:Configure:({ ViewCoordinates = text .. ", false" })
+  telescope:Configure({ ViewCoordinates = text .. ", false" })
   print(JSONEncode(telescope:GetCoordinate()))
 end)
 ```
